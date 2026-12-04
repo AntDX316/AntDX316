@@ -1,6 +1,6 @@
 # Anthony Abelardo
 
-I build web and desktop apps for the things I like to explore in local news, music, and design.
+I build mobile apps, developer tools, and AI experiments. My projects range from speech recognition and sensor dashboards to 3D games and engineering simulations. In my portfolio, you can explore a four-stroke engine in cutaway, drive a simulated RC car, or compare weather radar across towns.
 
 [Explore my portfolio](https://anthonyabelardo.dev)
 
