@@ -6,6 +6,10 @@ I build mobile apps, developer tools, and AI experiments. My projects range from
 
 ## Selected projects
 
+**All Action Glass**
+
+Explore architectural metal and glass services in New Jersey. [Visit All Action Glass](https://www.allactionglass.com/)
+
 **Signal News**
 
 Pick a location to read local headlines and check the forecast alongside them. [Open Signal News](https://signal-news-eight.vercel.app/)
