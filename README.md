@@ -1,6 +1,6 @@
-# Anthony Abelardo
+I’ve been using AI since ChatGPT launched in November 2022, trying out just about every major model and tool along the way.
 
-I build mobile apps, developer tools, and AI experiments. My projects range from speech recognition and sensor dashboards to 3D games and engineering simulations. In my portfolio, you can explore a four-stroke engine in cutaway, drive a simulated RC car, or compare weather radar across towns.
+I’m trying to help make the RSI-Godsend (ASI) happen everyday.
 
 [Explore my portfolio](https://anthonyabelardo.dev)
 
