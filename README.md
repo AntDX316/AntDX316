@@ -34,20 +34,28 @@ Across 47 test cases, all **10.4 million triangles** matched the previous build 
 - [**Merged PR #40 · Pull Request Template**](https://github.com/OpenKnots/terminal-ui/pull/40) — I added prompts for the problem being solved, before-and-after screenshots, and the exact test commands and results.
 - [**Merged PR #44 · Code Ownership**](https://github.com/OpenKnots/terminal-ui/pull/44) — I added a `CODEOWNERS` file that names a default owner and spells out who reviews documentation and GitHub configuration changes.
 
-## Selected projects
+## Selected Projects
 
-**All Action Glass**
+### All Action Glass
+
+[![All Action Glass homepage with a blue glass facade and metal cladding](assets/projects/all-action-glass.jpg)](https://www.allactionglass.com/)
 
 Explore architectural metal and glass services in New Jersey. [Visit All Action Glass](https://www.allactionglass.com/)
 
-**Signal News**
+### Signal News
+
+[![Signal News with topic filters and three illustrated headlines in the Discover feed](assets/projects/signal-news.jpg)](https://signal-news-eight.vercel.app/)
 
 Pick a location to read local headlines and check the forecast alongside them. [Open Signal News](https://signal-news-eight.vercel.app/)
 
-**SoundPlayer**
+### SoundPlayer
+
+[![SoundPlayer playing Electric Tide with a purple audio spectrum and a library organized by folder](assets/projects/soundplayer.png)](https://github.com/AntDX316/SoundPlayer)
 
 Browse your own music folders, watch the spectrum move as a track plays, and resume listening offline. [View SoundPlayer on GitHub](https://github.com/AntDX316/SoundPlayer)
 
-**ColorPaletteCreator**
+### ColorPaletteCreator
+
+[![ColorPaletteCreator showing five swatches from terracotta to deep green and their contrast score](assets/projects/color-palette-creator.png)](https://github.com/AntDX316/ColorPaletteCreator)
 
 Start with a photo, pull out a palette, and check which colors work together for readable text. [View ColorPaletteCreator on GitHub](https://github.com/AntDX316/ColorPaletteCreator)
