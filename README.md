@@ -6,11 +6,33 @@ I’m trying to help make the RSI-Godsend (ASI) happen everyday.
 
 ## Open Source Contributions
 
-**[Bob](https://github.com/Bndrwe/bob) · NVIDIA RTX Support**
+### [Bob](https://github.com/Bndrwe/bob) · NVIDIA RTX Modeling And Rendering
 
-I added an optional Windows build of Bob, a 3D engine for AI agents. It uses OptiX to render stills and animations and CUDA to cut and combine 3D meshes.
+I built an optional Windows GPU edition of Bob, a 3D engine for AI agents. I started with an OptiX renderer for still images like this one, then added animation and CUDA modeling so the GPU could build the parts it renders.
 
-On my RTX 5090, **18 of 21 STL exports finished faster** than in my previous build. When combining two high-resolution rings, moving mesh preparation to CUDA cut that step from **471 ms to 16.6 ms** (28× faster). I verified that all 47 test cases produced the same geometry. [View Merged PR #32](https://github.com/Bndrwe/bob/pull/32)
+![A brass gear, a hollow steel pipe tee, and a blue pegboard rendered in Bob with NVIDIA OptiX](assets/bob/rtx-parts.png)
+
+[**Merged PR #32**](https://github.com/Bndrwe/bob/pull/32) · [**Watch The Gear Animation**](https://github.com/AntDX316/AntDX316/blob/main/assets/bob/brass-orbit.gif) · [**Build Guide**](https://github.com/Bndrwe/bob/blob/main/tools/optix/README.md)
+
+**The pipe tee had to be hollow all the way through.** I wrote CUDA code to find where the inner and outer walls meet so all three openings connect. I also added support for cutting, joining, and intersecting closed meshes with curved surfaces, with checks for gaps and flipped triangles.
+
+Bob evaluates scripts in WSL. The Windows `bob.exe` runs CUDA modeling and OptiX rendering in the same process, reusing one OptiX session across animation frames.
+
+#### RTX 5090 Results
+
+On my RTX 5090, **18 of 21 STL exports finished faster** than in my previous build. Three smaller cuts took longer. For two high-resolution rings, I timed mesh preparation separately from the complete export.
+
+| Two-Ring Test | Median Time (Before → After) | Speedup |
+| --- | ---: | ---: |
+| Mesh preparation | 470.88 ms → 16.60 ms | **28.36×** |
+| Full STL export | 1.799 s → 1.444 s | **1.25×** |
+
+Across 47 test cases, all **10.4 million triangles** matched the previous build in both vertex positions and winding order.
+
+### [OpenKnots Terminal UI](https://github.com/OpenKnots/terminal-ui) · Contributor Workflow
+
+- [**Merged PR #40 · Pull Request Template**](https://github.com/OpenKnots/terminal-ui/pull/40) — I added prompts for the problem being solved, before-and-after screenshots, and the exact test commands and results.
+- [**Merged PR #44 · Code Ownership**](https://github.com/OpenKnots/terminal-ui/pull/44) — I added a `CODEOWNERS` file that names a default owner and spells out who reviews documentation and GitHub configuration changes.
 
 ## Selected projects
 
