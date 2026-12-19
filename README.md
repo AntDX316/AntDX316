@@ -10,7 +10,7 @@ I’m trying to help make the RSI-Godsend (ASI) happen everyday.
 
 I added an optional Windows build of Bob, a 3D engine for AI agents. It uses OptiX to render stills and animations and CUDA to cut and combine 3D meshes.
 
-In a test joining two high-resolution rings, my RTX 5090 prepared the meshes in **16.6 ms**, down from **471 ms** on the CPU. [View Merged PR #32](https://github.com/Bndrwe/bob/pull/32)
+On my RTX 5090, **18 of 21 STL exports finished faster** than in my previous build. When combining two high-resolution rings, moving mesh preparation to CUDA cut that step from **471 ms to 16.6 ms** (28× faster). I verified that all 47 test cases produced the same geometry. [View Merged PR #32](https://github.com/Bndrwe/bob/pull/32)
 
 ## Selected projects
 
