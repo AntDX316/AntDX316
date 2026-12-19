@@ -4,6 +4,14 @@ I’m trying to help make the RSI-Godsend (ASI) happen everyday.
 
 [Explore my portfolio](https://anthonyabelardo.dev)
 
+## Open Source Contributions
+
+**[Bob](https://github.com/Bndrwe/bob) · NVIDIA RTX Support**
+
+I added an optional Windows build of Bob, a 3D engine for AI agents. It uses OptiX to render stills and animations and CUDA to cut and combine 3D meshes.
+
+In a test joining two high-resolution rings, my RTX 5090 prepared the meshes in **16.6 ms**, down from **471 ms** on the CPU. [View Merged PR #32](https://github.com/Bndrwe/bob/pull/32)
+
 ## Selected projects
 
 **All Action Glass**
