@@ -50,9 +50,13 @@ Pick a location to read local headlines and check the forecast alongside them. [
 
 ### SoundPlayer
 
+I built this open-source desktop music player with **Electron** and later ported it to **Rust and Tauri**.
+
+[**Source Code On GitHub**](https://github.com/AntDX316/SoundPlayer) · [**Electron Version**](https://github.com/AntDX316/SoundPlayer/tree/legacy-electron-export)
+
 [![SoundPlayer playing Electric Tide with a purple audio spectrum and a library organized by folder](assets/projects/soundplayer.png)](https://github.com/AntDX316/SoundPlayer)
 
-Browse your own music folders, watch the spectrum move as a track plays, and resume listening offline. [View SoundPlayer on GitHub](https://github.com/AntDX316/SoundPlayer)
+Organize your music into folders, watch the live audio spectrum, and pick up where you left off, even offline.
 
 ### ColorPaletteCreator
 
