@@ -60,6 +60,10 @@ Organize your music into folders, watch the live audio spectrum, and pick up whe
 
 ### ColorPaletteCreator
 
+I built this open-source palette editor with [**Python and Streamlit**](https://github.com/AntDX316/ColorPaletteCreator/tree/main/legacy), then rebuilt it for the browser with **HTML, CSS, and JavaScript**.
+
+[**Source Code On GitHub**](https://github.com/AntDX316/ColorPaletteCreator) · [**Try The App**](https://color-palette-creator-phi.vercel.app/)
+
 [![ColorPaletteCreator showing five swatches from terracotta to deep green and their contrast score](assets/projects/color-palette-creator.png)](https://github.com/AntDX316/ColorPaletteCreator)
 
-Start with a photo, pull out a palette, and check which colors work together for readable text. [View ColorPaletteCreator on GitHub](https://github.com/AntDX316/ColorPaletteCreator)
+I used **Rust compiled to WebAssembly** to extract colors from photos right on your device. Build a five-color palette, check text contrast, and export the colors as CSS.
