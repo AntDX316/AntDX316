@@ -6,6 +6,14 @@ I’m trying to help make the RSI-Godsend (ASI) happen everyday.
 
 ## Open Source Contributions
 
+### [bsd-further](https://github.com/1337isnot1337/bsd-further) · Shortening The Weak BSD Proof In Lean
+
+I fixed build failures in the Lean formalization of the weak form of the Birch and Swinnerton-Dyer conjecture. One simplification replaced a chain of helper lemmas with a direct maximum over a finite set. The merged changes cut **370 lines and two modules** from the proof.
+
+The full Lean build passed, and I verified that `weakBSD` uses only the three permitted axioms. Both Rattle kernels passed six focused checks. The full Rattle run hit a memory limit.
+
+[**Merged PR #33**](https://github.com/1337isnot1337/bsd-further/pull/33) · [**GitHub Import Check**](https://github.com/1337isnot1337/bsd-further/actions/runs/50593091029)
+
 ### [Bob](https://github.com/Bndrwe/bob) · NVIDIA RTX Modeling And Rendering
 
 I built an optional Windows GPU edition of Bob, a 3D engine for AI agents. I started with an OptiX renderer for still images like this one, then added animation and CUDA modeling so the GPU could build the parts it renders.
