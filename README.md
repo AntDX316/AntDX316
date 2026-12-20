@@ -39,19 +39,12 @@ On my RTX 5090, **18 of 21 STL exports finished faster** than in my previous bui
 
 Across 47 test cases, all **10.4 million triangles** matched the previous build in both vertex positions and winding order.
 
-### [OpenKnots Terminal UI](https://github.com/OpenKnots/terminal-ui) · Code Ownership
+### [OpenKnots Terminal UI](https://github.com/OpenKnots/terminal-ui) · Contributor Workflow
 
-February 28, 2026<br>
-[**Merged PR #44**](https://github.com/OpenKnots/terminal-ui/pull/44)
-
-I added a `CODEOWNERS` file that names a default owner and spells out who reviews documentation and GitHub configuration changes.
-
-### [OpenKnots Terminal UI](https://github.com/OpenKnots/terminal-ui) · Pull Request Template
-
-February 28, 2026<br>
-[**Merged PR #40**](https://github.com/OpenKnots/terminal-ui/pull/40)
-
-I added prompts for the problem being solved, before-and-after screenshots, and the exact test commands and results.
+- February 28, 2026<br>
+  [**Merged PR #44 · Code Ownership**](https://github.com/OpenKnots/terminal-ui/pull/44) — I added a `CODEOWNERS` file that names a default owner and spells out who reviews documentation and GitHub configuration changes.
+- February 28, 2026<br>
+  [**Merged PR #40 · Pull Request Template**](https://github.com/OpenKnots/terminal-ui/pull/40) — I added prompts for the problem being solved, before-and-after screenshots, and the exact test commands and results.
 
 ## Selected Projects
 
